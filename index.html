@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111a32" />
+    <meta name="description" content="Join the Bansal family for Virh Singh Bansal's first Lohri celebration." />
+    <title>Virh Singh Bansal's First Lohri</title>
+    <link rel="preload" as="image" type="image/webp" href="/images/heritage-arch.webp" fetchpriority="high" />
+    <link rel="preload" as="image" type="image/webp" href="/images/heritage-door-left.webp" fetchpriority="high" />
+    <link rel="preload" as="image" type="image/webp" href="/images/heritage-door-right.webp" fetchpriority="high" />
+    <script>
+      if ("scrollRestoration" in history) {
+        history.scrollRestoration = "manual";
+      }
+      if (window.location.hash) {
+        history.replaceState(null, "", window.location.pathname + window.location.search);
+      }
+      window.scrollTo(0, 0);
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
